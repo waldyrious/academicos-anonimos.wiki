@@ -17,7 +17,7 @@ Esta página lista recursos úteis ao estudo e compreensão do fenómeno da proc
 ## Frases
 * _«The virtue of a person is measured not by exceptional actions, but by everyday habits.»_ —[Blaise Pascal](http://www.gutenberg.org/files/18269/18269-h/18269-h.htm#p_352)
 
-* «Nothing in the world can take the place of persistence. Talent will not; nothing is more common than unsuccessful men with talent. Genius will not; unrewarded genius is almost a proverb. Education will not; the world is full of educated derelicts. Persistence and determination are omnipotent. The slogan "press on" has solved and always will solve the problems of the human race._ — Calvin Coolidge
+* _«Nothing in the world can take the place of persistence. Talent will not; nothing is more common than unsuccessful men with talent. Genius will not; unrewarded genius is almost a proverb. Education will not; the world is full of educated derelicts. Persistence and determination are omnipotent. The slogan "press on" has solved and always will solve the problems of the human race._ — Calvin Coolidge
 
 ## Termos
-* Kung fu. Nao confundir com a arte marcial chinesa [Wushu](http://pt.wikipedia.org/wiki/Wushu), este termo refere-se a mestria de algo através de grande esforço. Todos nos podemos atingir kung fu naquilo que pretendemos desde que se invista nesse objectivo com tempo e dedicação.
+* **Kung fu**. Não confundir com a arte marcial chinesa [Wushu](http://pt.wikipedia.org/wiki/Wushu). Este termo refere-se à mestria de algo através de grande esforço. Todos nós podemos atingir *kung fu* naquilo que pretendemos, desde que se invista nesse objectivo com tempo e dedicação.

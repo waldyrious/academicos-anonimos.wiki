@@ -11,10 +11,18 @@
 [TeuxDeux]: https://teuxdeux.com/
 [Google calendar]: https://www.google.com/calendar/render?tab=mc#main_7|month
 
-## Coaching / habit
+## Coaching / habit forming
 
 - HabitRPG
 - Beeminder
 - StickK
 - GymPact
 - Coach.me
+
+## Background sounds / music
+
+- [Coffitivity](https://www.coffitivity.com/)
+- [Noisili](http://www.noisli.com/)
+- [Mindscapes](http://www.mindscapes.co/)
+- [Focus@will](http://www.focusatwill.com/)
+- [Study Music Project](https://www.youtube.com/user/StudyMusicProject/videos)
